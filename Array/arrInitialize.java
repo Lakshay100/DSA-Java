@@ -6,7 +6,8 @@ public class arrInitialize{
         System.out.println(arr[1]); // we are accessing array elements by  particular index.
 
 
-        int[] arr1 = new int[5]; 
+        int[] arr1 = new int[5]; // making a empty array of size 5
+        
         Scanner sc = new Scanner(System.in);
         int i;
 
